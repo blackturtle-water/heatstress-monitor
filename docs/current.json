@@ -1,8 +1,8 @@
 {
   "observedAt": "2026-11-29 08:03:00",
   "dataObservedAt": "2026-11-29 08:03:00",
-  "dataGeneratedAt": "2026-11-29 08:45:30",
-  "dataAgeMinutes": 42.5,
+  "dataGeneratedAt": "2026-11-29 09:00:51",
+  "dataAgeMinutes": 57.9,
   "isStaleData": true,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
@@ -17,30 +17,9 @@
   "previousLevel": "정상",
   "apiStatus": "STALE_DATA",
   "apiMessage": "실측 API 조회가 제한시간을 초과해 마지막 정상 관측값을 표시 중입니다.",
-  "forecastStatus": "HTTP_ERROR",
-  "forecastMessage": "HTTP_ERROR: <urlopen error [Errno 104] Connection reset by peer>",
+  "forecastStatus": "OK",
+  "forecastMessage": "",
   "forecastItems": [
-    {
-      "time": "0600",
-      "temperature": 2.0,
-      "humidity": 45.0,
-      "apparentTemperature": 24.2,
-      "level": "정상"
-    },
-    {
-      "time": "0700",
-      "temperature": 2.0,
-      "humidity": 45.0,
-      "apparentTemperature": 24.2,
-      "level": "정상"
-    },
-    {
-      "time": "0800",
-      "temperature": 2.0,
-      "humidity": 45.0,
-      "apparentTemperature": 24.2,
-      "level": "정상"
-    },
     {
       "time": "0900",
       "temperature": 4.0,
@@ -165,5 +144,6 @@
   "levelChangeTeamsNotified": false,
   "notificationReasons": [],
   "notificationReason": "holiday_or_weekend",
-  "teamsNotified": false
+  "teamsNotified": false,
+  "forecastFormula": "KOSHA_TABLE_INTERPOLATION"
 }
