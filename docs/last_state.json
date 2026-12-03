@@ -1,13 +1,13 @@
 {
   "level": "정상",
-  "apparentTemperature": 27.1,
-  "observedAt": "2026-12-03 15:50:00",
-  "dataGeneratedAt": "2026-12-03 16:00:49",
-  "temperature": 13.4,
-  "humidity": 81.9,
-  "windSpeed": 0.9,
-  "awsStation": "943",
-  "awsStationName": "매곡",
-  "awsObservedTime": "202612031550",
+  "apparentTemperature": 26.3,
+  "observedAt": "2026-12-03 16:07:00",
+  "dataGeneratedAt": "2026-12-03 16:15:29",
+  "temperature": 15.2,
+  "humidity": 71.4,
+  "windSpeed": 6.3,
+  "awsStation": "949",
+  "awsStationName": "정자",
+  "awsObservedTime": "202612031607",
   "regularReports": {}
 }
