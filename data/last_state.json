@@ -1,13 +1,13 @@
 {
   "level": "정상",
-  "apparentTemperature": 25.1,
-  "observedAt": "2026-12-04 19:52:00",
-  "dataGeneratedAt": "2026-12-04 20:30:37",
-  "temperature": 13.3,
-  "humidity": 55.0,
-  "windSpeed": 4.5,
-  "awsStation": "954",
-  "awsStationName": "온산",
-  "awsObservedTime": "202612041952",
+  "apparentTemperature": 25.0,
+  "observedAt": "2026-12-04 20:37:00",
+  "dataGeneratedAt": "2026-12-04 20:45:34",
+  "temperature": 16.8,
+  "humidity": 53.8,
+  "windSpeed": 0.9,
+  "awsStation": "898",
+  "awsStationName": "장생포",
+  "awsObservedTime": "202612042037",
   "regularReports": {}
 }
