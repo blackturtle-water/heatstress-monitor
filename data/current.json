@@ -1,8 +1,8 @@
 {
   "observedAt": "2026-12-04 19:52:00",
   "dataObservedAt": "2026-12-04 19:52:00",
-  "dataGeneratedAt": "2026-12-04 20:15:32",
-  "dataAgeMinutes": 23.5,
+  "dataGeneratedAt": "2026-12-04 20:30:37",
+  "dataAgeMinutes": 38.6,
   "isStaleData": true,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
@@ -60,5 +60,6 @@
   "levelChangeTeamsNotified": false,
   "notificationReasons": [],
   "notificationReason": "none",
-  "teamsNotified": false
+  "teamsNotified": false,
+  "forecastSource": "CACHE"
 }
