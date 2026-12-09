@@ -1,13 +1,13 @@
 {
   "level": "정상",
   "apparentTemperature": 27.2,
-  "observedAt": "2026-12-09 20:20:00",
-  "dataGeneratedAt": "2026-12-09 20:30:44",
+  "observedAt": "2026-12-09 20:37:00",
+  "dataGeneratedAt": "2026-12-09 20:45:30",
   "temperature": 8.5,
-  "humidity": 82.8,
-  "windSpeed": 6.6,
+  "humidity": 82.9,
+  "windSpeed": 5.8,
   "awsStation": "954",
   "awsStationName": "온산",
-  "awsObservedTime": "202612092020",
+  "awsObservedTime": "202612092037",
   "regularReports": {}
 }
