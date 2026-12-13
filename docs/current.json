@@ -1,100 +1,28 @@
 {
-  "observedAt": "2026-12-13 15:22:00",
-  "dataObservedAt": "2026-12-13 15:22:00",
-  "dataGeneratedAt": "2026-12-13 15:30:42",
-  "dataAgeMinutes": 8.7,
+  "observedAt": "2026-12-13 15:37:00",
+  "dataObservedAt": "2026-12-13 15:37:00",
+  "dataGeneratedAt": "2026-12-13 15:45:36",
+  "dataAgeMinutes": 8.6,
   "isStaleData": false,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
-  "awsStation": "898",
-  "awsStationName": "장생포",
-  "awsObservedTime": "202612131522",
-  "apparentTemperature": 26.6,
-  "temperature": 13.3,
-  "humidity": 74.9,
-  "windSpeed": 3.1,
+  "awsStation": "943",
+  "awsStationName": "매곡",
+  "awsObservedTime": "202612131537",
+  "apparentTemperature": 28.0,
+  "temperature": 6.6,
+  "humidity": 95.5,
+  "windSpeed": 2.8,
   "level": "정상",
   "previousLevel": "정상",
   "apiStatus": "OK",
   "apiMessage": "",
-  "forecastStatus": "OK",
-  "forecastMessage": "",
-  "forecastItems": [
-    {
-      "time": "1500",
-      "temperature": 14.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
-      "level": "정상"
-    },
-    {
-      "time": "1600",
-      "temperature": 14.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
-      "level": "정상"
-    },
-    {
-      "time": "1700",
-      "temperature": 12.0,
-      "humidity": 80.0,
-      "apparentTemperature": 27.0,
-      "level": "정상"
-    },
-    {
-      "time": "1800",
-      "temperature": 12.0,
-      "humidity": 80.0,
-      "apparentTemperature": 27.0,
-      "level": "정상"
-    },
-    {
-      "time": "1900",
-      "temperature": 11.0,
-      "humidity": 80.0,
-      "apparentTemperature": 27.0,
-      "level": "정상"
-    },
-    {
-      "time": "2000",
-      "temperature": 10.0,
-      "humidity": 85.0,
-      "apparentTemperature": 27.3,
-      "level": "정상"
-    },
-    {
-      "time": "2100",
-      "temperature": 10.0,
-      "humidity": 85.0,
-      "apparentTemperature": 27.3,
-      "level": "정상"
-    },
-    {
-      "time": "2200",
-      "temperature": 10.0,
-      "humidity": 85.0,
-      "apparentTemperature": 27.3,
-      "level": "정상"
-    },
-    {
-      "time": "2300",
-      "temperature": 9.0,
-      "humidity": 85.0,
-      "apparentTemperature": 27.3,
-      "level": "정상"
-    }
-  ],
-  "forecastMaxApparentTemperature": 27.3,
-  "forecastMaxTime": "2000",
-  "forecastMaxLevel": "정상",
-  "forecastMaxTemperature": 10.0,
-  "forecastMaxHumidity": 85.0,
+  "forecastStatus": "HTTP_ERROR",
+  "forecastMessage": "HTTP_ERROR: <urlopen error [Errno 104] Connection reset by peer>",
   "forecastBaseDate": "20261213",
   "forecastBaseTime": "1400",
   "forecastNx": "102",
   "forecastNy": "83",
-  "forecastGridName": "울산 남구",
-  "forecastSource": "CACHE",
   "levelChanged": false,
   "regularNotificationReason": "none",
   "regularTeamsNotified": false,
