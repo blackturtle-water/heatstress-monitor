@@ -1,46 +1,25 @@
 {
-  "observedAt": "2026-12-25 16:37:00",
-  "dataObservedAt": "2026-12-25 16:37:00",
-  "dataGeneratedAt": "2026-12-25 17:01:01",
-  "dataAgeMinutes": 24.0,
-  "isStaleData": true,
+  "observedAt": "2026-12-25 17:07:00",
+  "dataObservedAt": "2026-12-25 17:07:00",
+  "dataGeneratedAt": "2026-12-25 17:15:38",
+  "dataAgeMinutes": 8.6,
+  "isStaleData": false,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
   "awsStation": "898",
   "awsStationName": "장생포",
-  "awsObservedTime": "202612251637",
-  "apparentTemperature": 23.8,
-  "temperature": 7.9,
-  "humidity": 39.7,
-  "windSpeed": 4.1,
+  "awsObservedTime": "202612251707",
+  "apparentTemperature": 23.6,
+  "temperature": 7.4,
+  "humidity": 37.7,
+  "windSpeed": 3.3,
   "level": "정상",
   "previousLevel": "정상",
-  "apiStatus": "STALE_DATA",
-  "apiMessage": "실측 API 조회가 제한시간을 초과해 마지막 정상 관측값을 표시 중입니다.",
+  "apiStatus": "OK",
+  "apiMessage": "",
   "forecastStatus": "OK",
   "forecastMessage": "",
   "forecastItems": [
-    {
-      "time": "1500",
-      "temperature": 9.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
-      "level": "정상"
-    },
-    {
-      "time": "1600",
-      "temperature": 8.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
-      "level": "정상"
-    },
-    {
-      "time": "1700",
-      "temperature": 6.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
-      "level": "정상"
-    },
     {
       "time": "1800",
       "temperature": 4.0,
@@ -90,7 +69,7 @@
   "forecastMaxTemperature": 3.0,
   "forecastMaxHumidity": 50.0,
   "forecastBaseDate": "20261225",
-  "forecastBaseTime": "1400",
+  "forecastBaseTime": "1700",
   "forecastNx": "102",
   "forecastNy": "83",
   "forecastGridName": "울산 남구",
@@ -102,6 +81,5 @@
   "levelChangeTeamsNotified": false,
   "notificationReasons": [],
   "notificationReason": "holiday_or_weekend",
-  "teamsNotified": false,
-  "forecastSource": "CACHE"
+  "teamsNotified": false
 }
