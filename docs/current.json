@@ -1,18 +1,18 @@
 {
-  "observedAt": "2026-12-29 04:52:00",
-  "dataObservedAt": "2026-12-29 04:52:00",
-  "dataGeneratedAt": "2026-12-29 05:00:52",
-  "dataAgeMinutes": 8.9,
+  "observedAt": "2026-12-29 05:07:00",
+  "dataObservedAt": "2026-12-29 05:07:00",
+  "dataGeneratedAt": "2026-12-29 05:15:36",
+  "dataAgeMinutes": 8.6,
   "isStaleData": false,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
-  "awsStation": "954",
-  "awsStationName": "온산",
-  "awsObservedTime": "202612290452",
-  "apparentTemperature": 25.6,
-  "temperature": 2.4,
-  "humidity": 61.2,
-  "windSpeed": 1.1,
+  "awsStation": "898",
+  "awsStationName": "장생포",
+  "awsObservedTime": "202612290507",
+  "apparentTemperature": 26.3,
+  "temperature": 3.1,
+  "humidity": 70.8,
+  "windSpeed": 2.0,
   "level": "정상",
   "previousLevel": "정상",
   "apiStatus": "OK",
@@ -21,31 +21,10 @@
   "forecastMessage": "",
   "forecastItems": [
     {
-      "time": "0300",
-      "temperature": -1.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
-      "level": "정상"
-    },
-    {
-      "time": "0400",
-      "temperature": -1.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
-      "level": "정상"
-    },
-    {
-      "time": "0500",
-      "temperature": -1.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
-      "level": "정상"
-    },
-    {
       "time": "0600",
-      "temperature": -1.0,
-      "humidity": 75.0,
-      "apparentTemperature": 26.6,
+      "temperature": 0.0,
+      "humidity": 70.0,
+      "apparentTemperature": 26.2,
       "level": "정상"
     },
     {
@@ -57,7 +36,7 @@
     },
     {
       "time": "0800",
-      "temperature": 0.0,
+      "temperature": -1.0,
       "humidity": 65.0,
       "apparentTemperature": 25.9,
       "level": "정상"
@@ -65,50 +44,50 @@
     {
       "time": "0900",
       "temperature": 2.0,
-      "humidity": 55.0,
-      "apparentTemperature": 25.1,
+      "humidity": 50.0,
+      "apparentTemperature": 24.6,
       "level": "정상"
     },
     {
       "time": "1000",
-      "temperature": 4.0,
-      "humidity": 45.0,
-      "apparentTemperature": 24.2,
+      "temperature": 3.0,
+      "humidity": 40.0,
+      "apparentTemperature": 23.8,
       "level": "정상"
     },
     {
       "time": "1100",
       "temperature": 5.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
+      "humidity": 35.0,
+      "apparentTemperature": 23.3,
       "level": "정상"
     },
     {
       "time": "1200",
       "temperature": 6.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
+      "humidity": 35.0,
+      "apparentTemperature": 23.3,
       "level": "정상"
     },
     {
       "time": "1300",
       "temperature": 7.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
+      "humidity": 35.0,
+      "apparentTemperature": 23.3,
       "level": "정상"
     },
     {
       "time": "1400",
-      "temperature": 7.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
+      "temperature": 8.0,
+      "humidity": 35.0,
+      "apparentTemperature": 23.3,
       "level": "정상"
     },
     {
       "time": "1500",
-      "temperature": 7.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
+      "temperature": 8.0,
+      "humidity": 35.0,
+      "apparentTemperature": 23.3,
       "level": "정상"
     },
     {
@@ -121,64 +100,64 @@
     {
       "time": "1700",
       "temperature": 5.0,
-      "humidity": 50.0,
-      "apparentTemperature": 24.6,
+      "humidity": 45.0,
+      "apparentTemperature": 24.2,
       "level": "정상"
     },
     {
       "time": "1800",
       "temperature": 3.0,
-      "humidity": 55.0,
-      "apparentTemperature": 25.1,
+      "humidity": 50.0,
+      "apparentTemperature": 24.6,
       "level": "정상"
     },
     {
       "time": "1900",
       "temperature": 2.0,
-      "humidity": 60.0,
-      "apparentTemperature": 25.5,
+      "humidity": 55.0,
+      "apparentTemperature": 25.1,
       "level": "정상"
     },
     {
       "time": "2000",
-      "temperature": 2.0,
-      "humidity": 60.0,
-      "apparentTemperature": 25.5,
+      "temperature": 1.0,
+      "humidity": 55.0,
+      "apparentTemperature": 25.1,
       "level": "정상"
     },
     {
       "time": "2100",
       "temperature": 1.0,
-      "humidity": 65.0,
-      "apparentTemperature": 25.9,
+      "humidity": 60.0,
+      "apparentTemperature": 25.5,
       "level": "정상"
     },
     {
       "time": "2200",
-      "temperature": 1.0,
-      "humidity": 65.0,
-      "apparentTemperature": 25.9,
+      "temperature": 0.0,
+      "humidity": 60.0,
+      "apparentTemperature": 25.5,
       "level": "정상"
     },
     {
       "time": "2300",
       "temperature": 0.0,
-      "humidity": 70.0,
-      "apparentTemperature": 26.2,
+      "humidity": 65.0,
+      "apparentTemperature": 25.9,
       "level": "정상"
     }
   ],
-  "forecastMaxApparentTemperature": 26.6,
-  "forecastMaxTime": "0300",
+  "forecastMaxApparentTemperature": 26.2,
+  "forecastMaxTime": "0600",
   "forecastMaxLevel": "정상",
-  "forecastMaxTemperature": -1.0,
-  "forecastMaxHumidity": 75.0,
+  "forecastMaxTemperature": 0.0,
+  "forecastMaxHumidity": 70.0,
   "forecastBaseDate": "20261229",
-  "forecastBaseTime": "0200",
+  "forecastBaseTime": "0500",
   "forecastNx": "102",
   "forecastNy": "83",
   "forecastGridName": "울산 남구",
-  "forecastSource": "CACHE",
+  "forecastFormula": "KOSHA_TABLE_INTERPOLATION",
   "levelChanged": false,
   "regularNotificationReason": "none",
   "regularTeamsNotified": false,
