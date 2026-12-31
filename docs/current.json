@@ -1,9 +1,9 @@
 {
   "observedAt": "2026-12-31 16:50:00",
   "dataObservedAt": "2026-12-31 16:50:00",
-  "dataGeneratedAt": "2026-12-31 17:00:55",
-  "dataAgeMinutes": 10.9,
-  "isStaleData": false,
+  "dataGeneratedAt": "2026-12-31 17:15:36",
+  "dataAgeMinutes": 25.6,
+  "isStaleData": true,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
   "awsStation": "954",
@@ -15,32 +15,11 @@
   "windSpeed": 3.5,
   "level": "정상",
   "previousLevel": "정상",
-  "apiStatus": "OK",
-  "apiMessage": "",
+  "apiStatus": "STALE_DATA",
+  "apiMessage": "실측 API 조회가 제한시간을 초과해 마지막 정상 관측값을 표시 중입니다.",
   "forecastStatus": "OK",
   "forecastMessage": "",
   "forecastItems": [
-    {
-      "time": "1500",
-      "temperature": 11.0,
-      "humidity": 35.0,
-      "apparentTemperature": 23.3,
-      "level": "정상"
-    },
-    {
-      "time": "1600",
-      "temperature": 11.0,
-      "humidity": 40.0,
-      "apparentTemperature": 23.8,
-      "level": "정상"
-    },
-    {
-      "time": "1700",
-      "temperature": 9.0,
-      "humidity": 45.0,
-      "apparentTemperature": 24.2,
-      "level": "정상"
-    },
     {
       "time": "1800",
       "temperature": 7.0,
@@ -51,15 +30,15 @@
     {
       "time": "1900",
       "temperature": 6.0,
-      "humidity": 55.0,
-      "apparentTemperature": 25.1,
+      "humidity": 50.0,
+      "apparentTemperature": 24.6,
       "level": "정상"
     },
     {
       "time": "2000",
       "temperature": 6.0,
-      "humidity": 60.0,
-      "apparentTemperature": 25.5,
+      "humidity": 55.0,
+      "apparentTemperature": 25.1,
       "level": "정상"
     },
     {
@@ -79,8 +58,8 @@
     {
       "time": "2300",
       "temperature": 4.0,
-      "humidity": 65.0,
-      "apparentTemperature": 25.9,
+      "humidity": 70.0,
+      "apparentTemperature": 26.2,
       "level": "정상"
     }
   ],
@@ -90,7 +69,7 @@
   "forecastMaxTemperature": 5.0,
   "forecastMaxHumidity": 70.0,
   "forecastBaseDate": "20261231",
-  "forecastBaseTime": "1400",
+  "forecastBaseTime": "1700",
   "forecastNx": "102",
   "forecastNy": "83",
   "forecastGridName": "울산 남구",
