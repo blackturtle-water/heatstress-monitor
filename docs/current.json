@@ -1,8 +1,8 @@
 {
   "observedAt": "2027-01-02 19:35:00",
   "dataObservedAt": "2027-01-02 19:35:00",
-  "dataGeneratedAt": "2027-01-02 20:15:53",
-  "dataAgeMinutes": 40.9,
+  "dataGeneratedAt": "2027-01-02 20:30:38",
+  "dataAgeMinutes": 55.6,
   "isStaleData": true,
   "siteName": "유니드 울산공장",
   "address": "울산광역시 남구 상개로 142",
@@ -20,27 +20,6 @@
   "forecastStatus": "OK",
   "forecastMessage": "",
   "forecastItems": [
-    {
-      "time": "1800",
-      "temperature": 0.0,
-      "humidity": 50.0,
-      "apparentTemperature": 24.6,
-      "level": "정상"
-    },
-    {
-      "time": "1900",
-      "temperature": -1.0,
-      "humidity": 50.0,
-      "apparentTemperature": 24.6,
-      "level": "정상"
-    },
-    {
-      "time": "2000",
-      "temperature": -1.0,
-      "humidity": 50.0,
-      "apparentTemperature": 24.6,
-      "level": "정상"
-    },
     {
       "time": "2100",
       "temperature": -2.0,
@@ -69,7 +48,7 @@
   "forecastMaxTemperature": -2.0,
   "forecastMaxHumidity": 55.0,
   "forecastBaseDate": "20270102",
-  "forecastBaseTime": "1700",
+  "forecastBaseTime": "2000",
   "forecastNx": "102",
   "forecastNy": "83",
   "forecastGridName": "울산 남구",
